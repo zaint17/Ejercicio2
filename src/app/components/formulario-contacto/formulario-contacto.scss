@@ -1,0 +1,49 @@
+.form-container {
+  background-color: white;
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 500px;
+  color: #444;
+
+  h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    .title-red {
+      color: red;
+      font-weight: bold;
+    }
+    .title-blue {
+      color: #0056b3;
+      font-weight: bold;
+    }
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+
+    mat-form-field {
+      width: 100%;
+    }
+  }
+
+  mat-radio-group {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+
+    mat-radio-button {
+      margin-bottom: 5px;
+    }
+  }
+
+  .btn-enviar {
+    margin-top: 15px;
+    background-color: #d3485f;
+    color: white;
+    font-weight: bold;
+    border-radius: 20px;
+  }
+}

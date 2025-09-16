@@ -1,0 +1,90 @@
+.exitos-section {
+  position: relative;
+  background-color: #e9f3f8;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+
+.background-image {
+  background-image: url('/fondo-landing-3.jpg');
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+}
+
+  .content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 3rem 2rem;
+
+    .foreground-image {
+      max-width: 100%;
+      width: 800px;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .stats-box {
+      background-color: #d9001d;
+      color: white;
+      margin: 2rem auto 0;
+      border-radius: 3rem 3rem 3rem 3rem;
+      padding: 2rem;
+      max-width: 1000px;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+
+      p {
+        font-size: 1.5rem;
+        margin: 0;
+        font-weight: 300;
+
+        strong {
+          font-weight: bold;
+        }
+      }
+
+      .medallas {
+        text-align: right;
+
+        h2 {
+          color: #fff200;
+          font-size: 3rem;
+          margin: 0;
+          font-weight: 900;
+        }
+
+        span {
+          display: block;
+          font-size: 1.1rem;
+          font-weight: 300;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .content .foreground-image {
+      width: 100%;
+    }
+
+    .stats-box {
+      flex-direction: column;
+      text-align: center;
+
+      .medallas {
+        text-align: center;
+      }
+    }
+  }
+}

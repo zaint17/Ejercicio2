@@ -1,0 +1,28 @@
+<mat-toolbar class="navbar">
+  <img src="logo.png" alt="Logo" class="logo" />
+
+  <button mat-icon-button class="menu-btn" (click)="toggleMenu()">
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <nav class="nav-links desktop-menu">
+  <a mat-button (click)="scrollTo('inicio')">Inicio</a>
+  <a mat-button (click)="scrollTo('propuesta')">Propuesta educativa</a>
+  <a mat-button (click)="scrollTo('quienes')">Quiénes somos</a>
+  <a mat-button (click)="scrollTo('exitos')">Éxitos</a>
+  <a mat-button (click)="scrollTo('niveles')">Niveles</a>
+</nav>
+
+  <button mat-stroked-button class="turno-btn desktop-menu">
+    Turno tarde
+  </button>
+</mat-toolbar>
+
+<div class="mobile-menu" *ngIf="menuOpen">
+  <a mat-button (click)="scrollTo('inicio')">Inicio</a>
+  <a mat-button (click)="scrollTo('propuesta')">Propuesta educativa</a>
+  <a mat-button (click)="scrollTo('quienes')">Quiénes somos</a>
+  <a mat-button (click)="scrollTo('exitos')">Éxitos</a>
+  <a mat-button (click)="scrollTo('niveles')">Niveles</a>
+  <button mat-stroked-button class="turno-btn">Turno tarde</button>
+</div>
